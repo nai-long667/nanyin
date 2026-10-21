@@ -1,0 +1,483 @@
+{
+  "entities": [
+    {
+      "id": "history_1",
+      "name": "南音",
+      "name_cn": "南音",
+      "name_tw": "南音",
+      "entity_type": "history",
+      "description": "中国现存最古老的乐种之一，源于唐、发于宋，被誉为中国音乐历史的活化石",
+      "description_cn": "中国现存最古老的乐种之一，源于唐、发于宋，被誉为中国音乐历史的活化石",
+      "description_tw": "中国现存最古老的乐种之一，源于唐、发于宋，被誉为中国音乐历史的活化石",
+      "properties": {
+        "origin": "隋唐",
+        "region": "福建泉州",
+        "status": "联合国非物质文化遗产"
+      }
+    },
+    {
+      "id": "person_1",
+      "name": "蔡雅艺",
+      "name_cn": "蔡雅艺",
+      "name_tw": "蔡雅艺",
+      "entity_type": "person",
+      "description": "当代著名南音艺术家，国家级非物质文化遗产传承人",
+      "description_cn": "当代著名南音艺术家，国家级非物质文化遗产传承人",
+      "description_tw": "当代著名南音艺术家，国家级非物质文化遗产传承人",
+      "properties": {
+        "title": "御前清客",
+        "specialty": "琵琶演奏",
+        "region": "福建泉州"
+      }
+    },
+    {
+      "id": "person_2",
+      "name": "王大浩",
+      "name_cn": "王大浩",
+      "name_tw": "王大浩",
+      "entity_type": "person",
+      "description": "著名南音洞箫演奏家，泉州南音团团长",
+      "description_cn": "著名南音洞箫演奏家，泉州南音团团长",
+      "description_tw": "著名南音洞箫演奏家，泉州南音团团长",
+      "properties": {
+        "title": "一级演奏员",
+        "specialty": "洞箫演奏",
+        "region": "福建泉州"
+      }
+    },
+    {
+      "id": "person_3",
+      "name": "李白燕",
+      "name_cn": "李白燕",
+      "name_tw": "李白燕",
+      "entity_type": "person",
+      "description": "著名南音演唱家，嗓音清亮婉转，被誉为南音歌后",
+      "description_cn": "著名南音演唱家，嗓音清亮婉转，被誉为南音歌后",
+      "description_tw": "著名南音演唱家，嗓音清亮婉转，被誉为南音歌后",
+      "properties": {
+        "title": "一级演员",
+        "specialty": "南音演唱",
+        "region": "福建泉州"
+      }
+    },
+    {
+      "id": "instrument_1",
+      "name": "琵琶",
+      "name_cn": "琵琶",
+      "name_tw": "琵琶",
+      "entity_type": "instrument",
+      "description": "南音主要乐器，横抱形制，音色圆润清雅，是南音上四管之首",
+      "description_cn": "南音主要乐器，横抱形制，音色圆润清雅，是南音上四管之首",
+      "description_tw": "南音主要乐器，横抱形制，音色圆润清雅，是南音上四管之首",
+      "properties": {
+        "category": "上四管",
+        "origin": "唐代",
+        "feature": "横抱弹奏"
+      }
+    },
+    {
+      "id": "instrument_2",
+      "name": "洞箫",
+      "name_cn": "洞箫",
+      "name_tw": "洞箫",
+      "entity_type": "instrument",
+      "description": "南音主要吹管乐器，十目九节，音色深沉悠远，又称尺八",
+      "description_cn": "南音主要吹管乐器，十目九节，音色深沉悠远，又称尺八",
+      "description_tw": "南音主要吹管乐器，十目九节，音色深沉悠远，又称尺八",
+      "properties": {
+        "category": "上四管",
+        "origin": "唐代",
+        "feature": "十目九节"
+      }
+    },
+    {
+      "id": "instrument_3",
+      "name": "二弦",
+      "name_cn": "二弦",
+      "name_tw": "二弦",
+      "entity_type": "instrument",
+      "description": "南音拉弦乐器，琴筒以竹制成，音色柔和细腻",
+      "description_cn": "南音拉弦乐器，琴筒以竹制成，音色柔和细腻",
+      "description_tw": "南音拉弦乐器，琴筒以竹制成，音色柔和细腻",
+      "properties": {
+        "category": "上四管",
+        "origin": "宋代",
+        "feature": "竹制琴筒"
+      }
+    },
+    {
+      "id": "instrument_4",
+      "name": "三弦",
+      "name_cn": "三弦",
+      "name_tw": "三弦",
+      "entity_type": "instrument",
+      "description": "南音弹拨乐器，三根弦，音色浑厚有力",
+      "description_cn": "南音弹拨乐器，三根弦，音色浑厚有力",
+      "description_tw": "南音弹拨乐器，三根弦，音色浑厚有力",
+      "properties": {
+        "category": "上四管",
+        "origin": "宋代",
+        "feature": "三根弦"
+      }
+    },
+    {
+      "id": "instrument_5",
+      "name": "拍板",
+      "name_cn": "拍板",
+      "name_tw": "拍板",
+      "entity_type": "instrument",
+      "description": "南音打击乐器，五片木板组成，用于控制节奏",
+      "description_cn": "南音打击乐器，五片木板组成，用于控制节奏",
+      "description_tw": "南音打击乐器，五片木板组成，用于控制节奏",
+      "properties": {
+        "category": "下四管",
+        "origin": "古代",
+        "feature": "五片木板"
+      }
+    },
+    {
+      "id": "song_1",
+      "name": "走马",
+      "name_cn": "走马",
+      "name_tw": "走马",
+      "entity_type": "song",
+      "description": "南音四大名谱之一，描写骏马奔腾的场景，气势恢宏",
+      "description_cn": "南音四大名谱之一，描写骏马奔腾的场景，气势恢宏",
+      "description_tw": "南音四大名谱之一，描写骏马奔腾的场景，气势恢宏",
+      "properties": {
+        "category": "四大名谱",
+        "difficulty": "高级",
+        "duration": "约8分钟"
+      }
+    },
+    {
+      "id": "song_2",
+      "name": "梅花操",
+      "name_cn": "梅花操",
+      "name_tw": "梅花操",
+      "entity_type": "song",
+      "description": "南音四大名谱之一，以梅花为主题，表现高洁品格",
+      "description_cn": "南音四大名谱之一，以梅花为主题，表现高洁品格",
+      "description_tw": "南音四大名谱之一，以梅花为主题，表现高洁品格",
+      "properties": {
+        "category": "四大名谱",
+        "difficulty": "高级",
+        "duration": "约12分钟"
+      }
+    },
+    {
+      "id": "song_3",
+      "name": "百鸟归巢",
+      "name_cn": "百鸟归巢",
+      "name_tw": "百鸟归巢",
+      "entity_type": "song",
+      "description": "南音四大名谱之一，描绘百鸟归巢的生动场景",
+      "description_cn": "南音四大名谱之一，描绘百鸟归巢的生动场景",
+      "description_tw": "南音四大名谱之一，描绘百鸟归巢的生动场景",
+      "properties": {
+        "category": "四大名谱",
+        "difficulty": "中级",
+        "duration": "约10分钟"
+      }
+    },
+    {
+      "id": "song_4",
+      "name": "阳关三叠",
+      "name_cn": "阳关三叠",
+      "name_tw": "阳关三叠",
+      "entity_type": "song",
+      "description": "南音四大名谱之一，根据王维《送元二使安西》诗意创作",
+      "description_cn": "南音四大名谱之一，根据王维《送元二使安西》诗意创作",
+      "description_tw": "南音四大名谱之一，根据王维《送元二使安西》诗意创作",
+      "properties": {
+        "category": "四大名谱",
+        "difficulty": "高级",
+        "duration": "约15分钟"
+      }
+    },
+    {
+      "id": "place_1",
+      "name": "泉州",
+      "name_cn": "泉州",
+      "name_tw": "泉州",
+      "entity_type": "place",
+      "description": "南音的发源地，海上丝绸之路起点，历史文化名城",
+      "description_cn": "南音的发源地，海上丝绸之路起点，历史文化名城",
+      "description_tw": "南音的发源地，海上丝绸之路起点，历史文化名城",
+      "properties": {
+        "region": "福建省",
+        "status": "世遗城市",
+        "feature": "南音发源地"
+      }
+    },
+    {
+      "id": "place_2",
+      "name": "南音艺苑",
+      "name_cn": "南音艺苑",
+      "name_tw": "南音艺苑",
+      "entity_type": "place",
+      "description": "泉州南音传承中心，集演出、研究、教学于一体",
+      "description_cn": "泉州南音传承中心，集演出、研究、教学于一体",
+      "description_tw": "泉州南音传承中心，集演出、研究、教学于一体",
+      "properties": {
+        "region": "福建泉州",
+        "function": "传承中心",
+        "feature": "演出研究教学"
+      }
+    },
+    {
+      "id": "organization_1",
+      "name": "泉州南音团",
+      "name_cn": "泉州南音团",
+      "name_tw": "泉州南音团",
+      "entity_type": "organization",
+      "description": "专业南音演出团体，致力于南音艺术的传承与推广",
+      "description_cn": "专业南音演出团体，致力于南音艺术的传承与推广",
+      "description_tw": "专业南音演出团体，致力于南音艺术的传承与推广",
+      "properties": {
+        "region": "福建泉州",
+        "type": "专业团体",
+        "function": "演出推广"
+      }
+    },
+    {
+      "id": "event_1",
+      "name": "康熙御赐清客",
+      "name_cn": "康熙御赐清客",
+      "name_tw": "康熙御赐清客",
+      "entity_type": "event",
+      "description": "康熙五十二年，康熙皇帝御赐泉州南音艺人'御前清客'称号",
+      "description_cn": "康熙五十二年，康熙皇帝御赐泉州南音艺人'御前清客'称号",
+      "description_tw": "康熙五十二年，康熙皇帝御赐泉州南音艺人'御前清客'称号",
+      "properties": {
+        "year": "1713年",
+        "emperor": "康熙",
+        "significance": "极高荣誉"
+      }
+    },
+    {
+      "id": "event_2",
+      "name": "申遗成功",
+      "name_cn": "申遗成功",
+      "name_tw": "申遗成功",
+      "entity_type": "event",
+      "description": "2009年，泉州南音被联合国教科文组织列入人类非物质文化遗产代表作名录",
+      "description_cn": "2009年，泉州南音被联合国教科文组织列入人类非物质文化遗产代表作名录",
+      "description_tw": "2009年，泉州南音被联合国教科文组织列入人类非物质文化遗产代表作名录",
+      "properties": {
+        "year": "2009年",
+        "organization": "联合国教科文组织",
+        "status": "世界级非遗"
+      }
+    },
+    {
+      "id": "notation_1",
+      "name": "工乂谱",
+      "name_cn": "工乂谱",
+      "name_tw": "工乂谱",
+      "entity_type": "notation",
+      "description": "南音独特的记谱方式，使用'乂工六思一'等符号记录音高",
+      "description_cn": "南音独特的记谱方式，使用'乂工六思一'等符号记录音高",
+      "description_tw": "南音独特的记谱方式，使用'乂工六思一'等符号记录音高",
+      "properties": {
+        "origin": "古代",
+        "feature": "独特符号",
+        "status": "活化石"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_1",
+      "source_entity_id": "person_1",
+      "target_entity_id": "instrument_1",
+      "relation_type": "演奏",
+      "confidence": 0.95,
+      "context": "蔡雅艺擅长琵琶演奏"
+    },
+    {
+      "id": "rel_2",
+      "source_entity_id": "person_2",
+      "target_entity_id": "instrument_2",
+      "relation_type": "演奏",
+      "confidence": 0.95,
+      "context": "王大浩擅长洞箫演奏"
+    },
+    {
+      "id": "rel_3",
+      "source_entity_id": "person_1",
+      "target_entity_id": "song_1",
+      "relation_type": "演绎",
+      "confidence": 0.9,
+      "context": "蔡雅艺演绎《走马》"
+    },
+    {
+      "id": "rel_4",
+      "source_entity_id": "person_2",
+      "target_entity_id": "song_2",
+      "relation_type": "演绎",
+      "confidence": 0.9,
+      "context": "王大浩演绎《梅花操》"
+    },
+    {
+      "id": "rel_5",
+      "source_entity_id": "history_1",
+      "target_entity_id": "place_1",
+      "relation_type": "发源于",
+      "confidence": 1.0,
+      "context": "南音发源于泉州"
+    },
+    {
+      "id": "rel_6",
+      "source_entity_id": "instrument_1",
+      "target_entity_id": "history_1",
+      "relation_type": "属于",
+      "confidence": 1.0,
+      "context": "琵琶是南音主要乐器"
+    },
+    {
+      "id": "rel_7",
+      "source_entity_id": "instrument_2",
+      "target_entity_id": "history_1",
+      "relation_type": "属于",
+      "confidence": 1.0,
+      "context": "洞箫是南音主要乐器"
+    },
+    {
+      "id": "rel_8",
+      "source_entity_id": "instrument_3",
+      "target_entity_id": "history_1",
+      "relation_type": "属于",
+      "confidence": 1.0,
+      "context": "二弦是南音主要乐器"
+    },
+    {
+      "id": "rel_9",
+      "source_entity_id": "instrument_4",
+      "target_entity_id": "history_1",
+      "relation_type": "属于",
+      "confidence": 1.0,
+      "context": "三弦是南音主要乐器"
+    },
+    {
+      "id": "rel_10",
+      "source_entity_id": "song_1",
+      "target_entity_id": "history_1",
+      "relation_type": "属于",
+      "confidence": 1.0,
+      "context": "《走马》是南音四大名谱之一"
+    },
+    {
+      "id": "rel_11",
+      "source_entity_id": "song_2",
+      "target_entity_id": "history_1",
+      "relation_type": "属于",
+      "confidence": 1.0,
+      "context": "《梅花操》是南音四大名谱之一"
+    },
+    {
+      "id": "rel_12",
+      "source_entity_id": "song_3",
+      "target_entity_id": "history_1",
+      "relation_type": "属于",
+      "confidence": 1.0,
+      "context": "《百鸟归巢》是南音四大名谱之一"
+    },
+    {
+      "id": "rel_13",
+      "source_entity_id": "song_4",
+      "target_entity_id": "history_1",
+      "relation_type": "属于",
+      "confidence": 1.0,
+      "context": "《阳关三叠》是南音四大名谱之一"
+    },
+    {
+      "id": "rel_14",
+      "source_entity_id": "organization_1",
+      "target_entity_id": "place_1",
+      "relation_type": "位于",
+      "confidence": 1.0,
+      "context": "泉州南音团位于泉州"
+    },
+    {
+      "id": "rel_15",
+      "source_entity_id": "place_2",
+      "target_entity_id": "place_1",
+      "relation_type": "位于",
+      "confidence": 1.0,
+      "context": "南音艺苑位于泉州"
+    },
+    {
+      "id": "rel_16",
+      "source_entity_id": "event_1",
+      "target_entity_id": "history_1",
+      "relation_type": "关于",
+      "confidence": 1.0,
+      "context": "康熙御赐清客是关于南音的重要历史事件"
+    },
+    {
+      "id": "rel_17",
+      "source_entity_id": "event_2",
+      "target_entity_id": "history_1",
+      "relation_type": "关于",
+      "confidence": 1.0,
+      "context": "申遗成功是关于南音的重要事件"
+    },
+    {
+      "id": "rel_18",
+      "source_entity_id": "notation_1",
+      "target_entity_id": "history_1",
+      "relation_type": "属于",
+      "confidence": 1.0,
+      "context": "工乂谱是南音独特的记谱方式"
+    },
+    {
+      "id": "rel_19",
+      "source_entity_id": "person_3",
+      "target_entity_id": "history_1",
+      "relation_type": "传承",
+      "confidence": 0.95,
+      "context": "李白燕传承南音艺术"
+    },
+    {
+      "id": "rel_20",
+      "source_entity_id": "person_1",
+      "target_entity_id": "organization_1",
+      "relation_type": "属于",
+      "confidence": 0.85,
+      "context": "蔡雅艺属于泉州南音团"
+    },
+    {
+      "id": "rel_21",
+      "source_entity_id": "instrument_5",
+      "target_entity_id": "history_1",
+      "relation_type": "属于",
+      "confidence": 1.0,
+      "context": "拍板是南音主要乐器"
+    },
+    {
+      "id": "rel_22",
+      "source_entity_id": "instrument_5",
+      "target_entity_id": "song_1",
+      "relation_type": "用于",
+      "confidence": 0.9,
+      "context": "拍板用于演奏《走马》"
+    },
+    {
+      "id": "rel_23",
+      "source_entity_id": "instrument_5",
+      "target_entity_id": "song_2",
+      "relation_type": "用于",
+      "confidence": 0.9,
+      "context": "拍板用于演奏《梅花操》"
+    },
+    {
+      "id": "rel_24",
+      "source_entity_id": "person_3",
+      "target_entity_id": "instrument_5",
+      "relation_type": "使用",
+      "confidence": 0.8,
+      "context": "李白燕使用拍板伴奏"
+    }
+  ]
+}

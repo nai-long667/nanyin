@@ -1,0 +1,70 @@
+version: '3.8'
+
+services:
+  # MongoDB数据库
+  mongodb:
+    image: mongo:7.0
+    container_name: nanyin-mongodb
+    restart: always
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: password123
+      MONGO_INITDB_DATABASE: nanyin_platform
+    volumes:
+      - mongodb_data:/data/db
+    networks:
+      - nanyin-network
+
+  # 后端API服务
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: backend
+    container_name: nanyin-backend
+    restart: always
+    ports:
+      - "5000:5000"
+    environment:
+      - NODE_ENV=production
+      - PORT=5000
+      - MONGODB_URI=mongodb://admin:password123@mongodb:27017/nanyin_platform?authSource=admin
+      - JWT_SECRET=your-super-secret-jwt-key-change-this-in-production
+      - JWT_EXPIRE=7d
+      - UPLOAD_PATH=./uploads
+    volumes:
+      - uploads_data:/app/backend/uploads
+    depends_on:
+      - mongodb
+    networks:
+      - nanyin-network
+
+  # 前端Nginx服务
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: frontend-builder
+    container_name: nanyin-frontend-build
+    # 使用nginx来服务静态文件
+    image: nginx:alpine
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf
+      - frontend_dist:/usr/share/nginx/html
+    depends_on:
+      - backend
+    networks:
+      - nanyin-network
+
+volumes:
+  mongodb_data:
+  uploads_data:
+  frontend_dist:
+
+networks:
+  nanyin-network:
+    driver: bridge

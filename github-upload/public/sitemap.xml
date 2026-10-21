@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- 主页 -->
+  <url>
+    <loc>https://nanyin-platform.com</loc>
+    <lastmod>2026-03-27</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  
+  <!-- 知识图谱页面 -->
+  <url>
+    <loc>https://nanyin-platform.com/graph</loc>
+    <lastmod>2026-03-27</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <!-- 南音曲库页面 -->
+  <url>
+    <loc>https://nanyin-platform.com/library</loc>
+    <lastmod>2026-03-27</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <!-- 工乂谱展示页面 -->
+  <url>
+    <loc>https://nanyin-platform.com/score</loc>
+    <lastmod>2026-03-27</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <!-- 个人中心页面 -->
+  <url>
+    <loc>https://nanyin-platform.com/user</loc>
+    <lastmod>2026-03-27</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- 动态内容占位符 -->
+  <!-- 实际部署时，这里应该通过后端生成包含所有工乂谱、曲库、知识图谱节点的索引 -->
+</urlset>
